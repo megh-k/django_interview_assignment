@@ -5,4 +5,4 @@ from staff.models import RelationshipManager
 
 @admin.register(RelationshipManager)
 class RelationshipManagerAdmin(admin.ModelAdmin):
-    pass
+    search_fields = ["first_name", "last_name"]

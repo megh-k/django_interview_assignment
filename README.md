@@ -40,7 +40,7 @@ Note: All the other users that have been loaded have their password set to `admi
 ### Features
 
 <details>
-<summary><u>Automate the collection of documents</u></summary>
+<summary><u>✅ Automate the collection of documents</u></summary>
 
 > Provide a way for an RM to create a "document request" for a specific client.
 > When the request has been created, the system will email the client to ask them for a document.
@@ -49,7 +49,7 @@ Note: All the other users that have been loaded have their password set to `admi
 </details>
 
 <details>
-<summary><u>Active Client Filter</u></summary>
+<summary><u>✅ Active Client Filter</u></summary>
 
 > You'll notice that the Client Admin shows only active clients. 
 > This can be confirmed by deactivating a client - you'll see that the client is no longer visible.
@@ -59,7 +59,7 @@ Note: All the other users that have been loaded have their password set to `admi
 </details>
 
 <details>
-<summary><u>Document Access</u></summary>
+<summary><u>✅ Document Access</u></summary>
 
 > Documents (i.e. the actual files) must be accessible to the RMs when needed.
 > However defining a URL route to the document folder might introduce a security risk.
@@ -70,14 +70,14 @@ Note: All the other users that have been loaded have their password set to `admi
 ### UI Improvements
 
 <details>
-<summary><u>Admin List</u></summary>
+<summary><u>✅ Admin List</u></summary>
 
 > The Client list has a few UX-related features that make the user's life easier. 
 > What else can you add? And are these features relevant to any of the other Admin screens?
 </details>
 
 <details>
-<summary><u>Admin View/Edit</u></summary>
+<summary><u>✅ Admin View/Edit</u></summary>
 
 > When you add/edit an item on any Admin screens, the form layout is auto-generated but won't always be nice. 
 > Can you improve the layout in any way? Django admin has some very useful customization options for that.
@@ -86,7 +86,7 @@ Note: All the other users that have been loaded have their password set to `admi
 </details>
 
 <details>
-<summary><u>Selecting from Lists</u></summary>
+<summary><u>✅ Selecting from Lists</u></summary>
 
 > In the admin change views, you will be selecting an item from a drop-down in certain places, e.g. selecting an RM for a client.
 > However, after a while, those lists may grow very long, and finding something in them could be tedious. 
@@ -96,7 +96,7 @@ Note: All the other users that have been loaded have their password set to `admi
 ### Bugs
 
 <details>
-<summary><u>Deleted Data</u></summary>
+<summary><u>✅ Deleted Data</u></summary>
 
 > Somebody deleted a client from our back-end recently, and suddenly a bunch of documents went missing. 
 > Can you find a bug that would cause something like this? 
@@ -104,7 +104,7 @@ Note: All the other users that have been loaded have their password set to `admi
 </details>
 
 <details>
-<summary><u>Blank Fields</u></summary>
+<summary><u>✅ Blank Fields</u></summary>
 
 > Hopefully, you have noticed some records with blank field values in the Admin. 
 > Can you think of a way to prevent staff from leaving those fields blank? 
@@ -113,7 +113,7 @@ Note: All the other users that have been loaded have their password set to `admi
 </details>
 
 <details>
-<summary><u>Too Many SQL Queries</u></summary>
+<summary><u>🤨🤔 Too Many SQL Queries</u></summary>
 
 > The Client Admin screen displays information that is not contained in the Client table when displaying the list of clients.
 > That means we will execute extra SQL queries to retrieve that data - in fact, it creates an extra query for every client shown.
@@ -123,7 +123,7 @@ Note: All the other users that have been loaded have their password set to `admi
 ### Bonus
 
 <details>
-<summary><u>Unit Testing</u></summary>
+<summary><u>✅ Unit Testing</u></summary>
 
 > For bonus points, can you add any unit tests that would help bolster the robustness of our product? 
 > Even one or two tests can show us that you are familiar with how unit testing works.

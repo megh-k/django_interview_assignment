@@ -15,8 +15,24 @@ Including another URLconf
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 from django.contrib import admin
-from django.urls import path
+from django.urls import path, include
+from django.conf import settings
+import debug_toolbar
+from django.contrib.auth.decorators import login_required
+from django.views.static import serve as static_serve
+from django.urls import re_path
 
 urlpatterns = [
+    path("documents/", include("documents.urls")),
     path('admin/', admin.site.urls),
 ]
+
+if settings.DEBUG:
+    urlpatterns += [
+        path("__debug__/", include(debug_toolbar.urls)),
+        re_path(
+                r'^media/(?P<path>.*)$',
+                login_required(static_serve),
+                {'document_root': settings.MEDIA_ROOT}
+            ),
+    ]

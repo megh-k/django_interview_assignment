@@ -2,20 +2,15 @@ from django.db import models
 
 from staff.models import RelationshipManager
 
-
-class ActiveClientsManager(models.Manager):
-    def get_queryset(self):
-        return super().get_queryset().filter(active=True)
-
-
 class Client(models.Model):
     first_name = models.CharField(max_length=30)
     last_name = models.CharField(max_length=50)
     relationship_manager = models.ForeignKey(RelationshipManager, on_delete=models.CASCADE)
     active = models.BooleanField(default=True)
+    email_address = models.EmailField(blank=False, default="example@django.dev")
 
-    objects = ActiveClientsManager()
-    all_objects = models.Manager()
+    # fixed: all_objects should be objects
+    objects = models.Manager()
 
     @property
     def name(self):
